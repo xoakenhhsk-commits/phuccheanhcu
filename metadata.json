@@ -1,0 +1,5 @@
+{
+  "name": "Phục Hồi Ảnh Cũ AI",
+  "description": "Ứng dụng web sử dụng trí tuệ nhân tạo Gemini để phục hồi, sửa chữa và nâng cấp những bức ảnh cũ, mờ, xước thành ảnh sắc nét và chân thực.",
+  "requestFramePermissions": []
+}
